@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/1248-count-number-of-nice-subarrays) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1480-running-sum-of-1d-array](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/1480-running-sum-of-1d-array) |
 | [1710-maximum-units-on-a-truck](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/1710-maximum-units-on-a-truck) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Sliding Window
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1480-running-sum-of-1d-array](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
 | ------- |
