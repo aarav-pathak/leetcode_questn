@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0134-gas-station](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/0134-gas-station) |
+| [0303-range-sum-query-immutable](https://github.com/aarav-pathak/leetcode_questn/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/aarav-pathak/leetcode_questn/tree/master/0724-find-pivot-index) |
 | [0904-fruit-into-baskets](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/0930-binary-subarrays-with-sum) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/aarav-pathak/leetcode_questn/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/aarav-pathak/leetcode_questn/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/1248-count-number-of-nice-subarrays) |
@@ -206,4 +208,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/aaravpathak9984-boop/leetcode_questn/tree/master/0547-number-of-provinces) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/aarav-pathak/leetcode_questn/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
