@@ -2,16 +2,9 @@ class Solution {
 public:
     vector<int> runningSum(vector<int>& v) {
         int n=v.size();
-        vector<int> ans(n);
-        for(int i=0;i<n;i++){
-            int s=0;
-            for(int j=0;j<=i;j++){
-                s+=v[j];
-
-            }
-            ans[i]=s;
+        for(int i=1;i<n;i++){
+            v[i]+=v[i-1];
         }
-        return ans;
-        
+        return v;
     }
 };
